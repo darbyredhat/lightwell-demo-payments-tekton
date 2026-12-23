@@ -1,7 +1,7 @@
 # payments-service
 
 
-A small demo Maven app (`com.example.payments`) with typical open source dependencies, used by all four demos. Not a production payments product.
+A small demo Maven app (`com.example.payments`) with typical open source dependencies, used by every demo. Not a production payments product.
 
 Originally written by Anurag Saran ([anurag-saran/payments-service](https://github.com/anurag-saran/payments-service)); see [CREDITS.md](https://github.com/darbyredhat/lightwell-demos/blob/main/CREDITS.md) for what changed.
 
@@ -19,9 +19,13 @@ mvn -B verify
 
 | Demo | How |
 |---|---|
-| [01 Lightwell walkthrough](https://github.com/darbyredhat/lightwell-demos/tree/main/demos/01-lightwell-walkthrough/) | The plugin's scanner reads this `pom.xml` |
-| [02 Artifactory and Xray](https://github.com/darbyredhat/lightwell-demos/tree/main/demos/02-artifactory-xray/) | Built through Artifactory (a Maven mirror in that demo's `settings.xml`) |
-| [03 GitHub plugin](https://github.com/darbyredhat/lightwell-demos/tree/main/demos/03-github-plugin/) | Copied into its own GitHub repo; the plugin opens a pull request on it |
-| [04 Dependabot](https://github.com/darbyredhat/lightwell-demos/tree/main/demos/04-dependabot/) | Copied into a second GitHub repo with Dependabot alerts on; the plugin opens a pull request on it |
+| [Lightwell walkthrough](https://github.com/darbyredhat/lightwell-demos/tree/main/demos/00-getting-started/lightwell-walkthrough/) | The plugin's scanner reads this `pom.xml` |
+| [Artifactory and Xray](https://github.com/darbyredhat/lightwell-demos/tree/main/demos/01-artifact-repositories/artifactory-xray/) | Built through Artifactory (a Maven mirror in that demo's `settings.xml`) |
+| [Nexus](https://github.com/darbyredhat/lightwell-demos/tree/main/demos/01-artifact-repositories/nexus/) | Built through Nexus Repository (a Maven mirror in that demo's `settings.xml`) |
+| [Dependabot](https://github.com/darbyredhat/lightwell-demos/tree/main/demos/02-remediation-techniques/dependabot/) | Copied into a GitHub repo with Dependabot alerts on; the GitHub plugin opens a pull request on it |
+| [GitHub plugin](https://github.com/darbyredhat/lightwell-demos/tree/main/demos/02-remediation-techniques/github-plugin/) | Copied into its own GitHub repo; the plugin opens a pull request on it |
+| [GitLab plugin](https://github.com/darbyredhat/lightwell-demos/tree/main/demos/02-remediation-techniques/gitlab-plugin/) | Copied into a GitLab project; the GitLab plugin opens a merge request on it |
+| [Renovate](https://github.com/darbyredhat/lightwell-demos/tree/main/demos/02-remediation-techniques/renovate/) | Copied into a GitHub repo; Renovate opens a pull request on it |
+| [Tekton](https://github.com/darbyredhat/lightwell-demos/tree/main/demos/02-remediation-techniques/tekton/) | Copied into a GitHub repo; OpenShift Pipelines opens a pull request on it |
 
-In the Demo 8 repo, OpenShift Pipelines runs `mvn verify` on each pull request and reports it as the `tekton/mvn-verify` check; the repo has no GitHub workflows.
+In the Tekton demo repo, OpenShift Pipelines runs `mvn verify` on each pull request and reports it as the `tekton/mvn-verify` check; the repo has no GitHub workflows.
